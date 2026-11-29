@@ -140,3 +140,178 @@ Object.assign(QUIZZES, {
     }
   ]
 });
+
+/* PHYSICS knowledge checks. */
+Object.assign(QUIZZES, {
+  "faraday": [
+    {
+      "question": "What causes an electromotive force to be induced in a coil?",
+      "options": [
+        "A constant magnetic flux",
+        "A change in magnetic flux through the coil",
+        "A constant resistance of the coil",
+        "A constant electric charge on the coil"
+      ],
+      "answer": 1,
+      "explanation": "Faraday’s law states that an emf is induced when magnetic flux through a coil changes with time."
+    },
+    {
+      "question": "What does the negative sign in Faraday’s law represent?",
+      "options": [
+        "The resistance of the coil is negative",
+        "The magnetic flux is always negative",
+        "The induced emf is always negative",
+        "The induced effect opposes the change in magnetic flux"
+      ],
+      "answer": 3,
+      "explanation": "Lenz’s law states that the induced current, if the circuit is closed, produces a magnetic field opposing the change in magnetic flux."
+    },
+    {
+      "question": "For the same change in magnetic flux per turn and the same time interval, what happens to the magnitude of induced emf if the number of coil turns doubles?",
+      "options": [
+        "It doubles",
+        "It halves",
+        "It remains unchanged",
+        "It quadruples"
+      ],
+      "answer": 0,
+      "explanation": "The magnitude of the average emf is N|ΔΦ|/Δt. Doubling the number of turns doubles the magnitude."
+    },
+    {
+      "question": "A coil has 20 turns. The magnetic flux through each turn changes by 0.10 Wb in 2.0 s. What is the magnitude of the average induced emf?",
+      "options": [
+        "0.05 V",
+        "0.20 V",
+        "1.0 V",
+        "4.0 V"
+      ],
+      "answer": 2,
+      "explanation": "|ε| = N|ΔΦ|/Δt = 20 × 0.10 Wb / 2.0 s = 1.0 V."
+    },
+    {
+      "question": "Which device uses electromagnetic induction to convert mechanical energy into electrical energy?",
+      "options": [
+        "An electric heater",
+        "An electric generator",
+        "A fixed resistor",
+        "A charged capacitor"
+      ],
+      "answer": 1,
+      "explanation": "A generator changes magnetic flux through a coil by relative motion, inducing an emf and converting mechanical energy into electrical energy."
+    }
+  ],
+  "young": [
+    {
+      "question": "Which property of light was demonstrated by Young’s double-slit experiment?",
+      "options": [
+        "Its wave nature",
+        "Its electric charge",
+        "Its rest mass",
+        "Its constant amplitude in every medium"
+      ],
+      "answer": 0,
+      "explanation": "The alternating bright and dark fringes show interference, providing evidence for the wave nature of light."
+    },
+    {
+      "question": "What type of interference produces bright fringes in Young’s double-slit experiment?",
+      "options": [
+        "Destructive interference",
+        "Constructive interference",
+        "Random interference",
+        "Complete cancellation"
+      ],
+      "answer": 1,
+      "explanation": "When two coherent waves arrive in phase, their amplitudes add and produce bright fringes through constructive interference."
+    },
+    {
+      "question": "When two light waves of equal amplitude meet in opposite phase, which interference occurs and what fringe is formed?",
+      "options": [
+        "Constructive interference — bright fringe",
+        "Destructive interference — bright fringe",
+        "Constructive interference — dark fringe",
+        "Destructive interference — dark fringe"
+      ],
+      "answer": 3,
+      "explanation": "Equal-amplitude waves arriving π radians out of phase cancel, producing a dark fringe through destructive interference."
+    },
+    {
+      "question": "In the small-angle bright-fringe formula y = nLλ/d, what does d represent?",
+      "options": [
+        "The wavelength of light",
+        "The distance from the slits to the screen",
+        "The separation between the two slits",
+        "The distance of a fringe from the center"
+      ],
+      "answer": 2,
+      "explanation": "d is the center-to-center separation of the slits. L is the screen distance, λ is wavelength, and n is fringe order."
+    },
+    {
+      "question": "Which of the following is a practical application of the interference principle illustrated by Young’s double-slit experiment?",
+      "options": [
+        "Ohmic heating",
+        "Holography",
+        "Electrolysis",
+        "Mechanical spring weighing"
+      ],
+      "answer": 1,
+      "explanation": "Holography uses interference between coherent light waves to record and reconstruct wavefront information. Optical interferometry and precision measurement are other applications."
+    }
+  ],
+  "hooke": [
+    {
+      "question": "Which equation expresses the restoring force of an ideal spring within its elastic limit?",
+      "options": [
+        "F = k/x",
+        "F = −kx",
+        "F = −k/x",
+        "F = x/k"
+      ],
+      "answer": 1,
+      "explanation": "Hooke’s law is F = −kx, where k is the spring constant and x is displacement from the spring’s natural length in this force model."
+    },
+    {
+      "question": "What does the negative sign in F = −kx indicate?",
+      "options": [
+        "The spring constant is negative",
+        "The force magnitude is always negative",
+        "The force acts opposite to the displacement",
+        "The spring can only be compressed"
+      ],
+      "answer": 2,
+      "explanation": "The negative sign indicates that the spring force opposes the deformation and tends to restore the spring to its natural length."
+    },
+    {
+      "question": "An ideal spring with spring constant 40 N/m is stretched by 0.10 m. What is the magnitude of the spring force?",
+      "options": [
+        "4 N",
+        "0.4 N",
+        "40 N",
+        "400 N"
+      ],
+      "answer": 0,
+      "explanation": "|F| = k|x| = 40 N/m × 0.10 m = 4 N."
+    },
+    {
+      "question": "Two ideal vertical springs carry the same mass under the same gravity. If the spring constant doubles, what happens to the equilibrium extension?",
+      "options": [
+        "It doubles",
+        "It quadruples",
+        "It remains unchanged",
+        "It halves"
+      ],
+      "answer": 3,
+      "explanation": "At static equilibrium kx = mg, so x = mg/k. Doubling k at fixed mass and gravity halves the extension."
+    },
+    {
+      "question": "For small oscillations of an ideal mass–spring system, what happens to the period if the attached mass becomes four times as large while k remains constant?",
+      "options": [
+        "It becomes four times as long",
+        "It doubles",
+        "It halves",
+        "It remains unchanged"
+      ],
+      "answer": 1,
+      "explanation": "The period is T = 2π√(m/k). Multiplying m by four multiplies T by √4 = 2."
+    }
+  ]
+});

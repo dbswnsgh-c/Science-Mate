@@ -19,3 +19,16 @@
 .theme-chemistry.quiz-shell .quiz-score-ring>div{background:#006e93}
 .quiz-entry.theme-chemistry{border-color:#cde7ec}
 @media(max-width:640px){.theme-chemistry.quiz-shell .quiz-collection{grid-template-columns:1fr}}
+
+/* Physics overrides — retain the existing subject palette. */
+.quiz-shell.theme-physics{--q-purple:#004aac;--q-dark:#063d89;--q-soft:#e8f2fc;--q-line:#cddff4}
+.theme-physics.quiz-shell .quiz-intro,.theme-physics.quiz-shell .quiz-result-hero{background:linear-gradient(115deg,#063d89,#004aac)}
+.theme-physics.quiz-shell .quiz-intro p,.theme-physics.quiz-shell .quiz-result-hero p{color:#e8f2fc}
+.theme-physics.quiz-shell .quiz-option:hover:not(:disabled),.theme-physics.quiz-shell .quiz-letter,.theme-physics.quiz-shell .quiz-light:hover:not(:disabled){background:#e8f2fc}
+.theme-physics.quiz-shell .quiz-option.selected .quiz-letter{background:var(--q-purple);color:white}
+.theme-physics.quiz-shell .quiz-option.correct .quiz-letter{background:#15734f;color:white}
+.theme-physics.quiz-shell .quiz-option.incorrect .quiz-letter{background:#a7353b;color:white}
+.theme-physics.quiz-shell .quiz-progress i{background:#25b6ed}
+.theme-physics.quiz-shell .quiz-sidebar .eyebrow,.theme-physics.quiz-shell .quiz-counter span,.theme-physics.quiz-shell .quiz-sidebar-foot span,.theme-physics.quiz-shell .quiz-sidebar p,.theme-physics.quiz-shell .quiz-score-ring span{color:#e8f2fc}
+.theme-physics.quiz-shell .quiz-score-ring>div{background:#004aac}
+.quiz-entry.theme-physics{border-color:#cddff4}

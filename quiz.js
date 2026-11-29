@@ -1,7 +1,7 @@
 /* Quiz UI and state. No external libraries or server required. */
 let quizState = null;
 const quizIds = Object.keys(QUIZZES);
-const quizSubjects = ['e-circuit', 'chemistry'];
+const quizSubjects = ['e-circuit', 'chemistry', 'physics'];
 const quizLetters = ['A','B','C','D'];
 const quizHeading = id => TOPICS[id].title;
 function quizMenu(subject = 'e-circuit'){
